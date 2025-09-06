@@ -1,0 +1,126 @@
+/* Estilos generales */
+body {
+    font-family: Verdana, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f9f0; /* Verde muy suave de fondo */
+    color: #2c3e50;
+}
+
+/* Header */
+header {
+    background-color: #27ae60; /* Verde  */
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+/* Menú vertical */
+nav {
+    width: 220px;
+    margin: 20px;
+    padding: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 10px 0;
+}
+
+nav ul li a {
+    display: block;
+    text-decoration: none;
+    background-color: #27ae60; /* Verde más oscuro */
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+nav ul li a:hover {
+    background-color: #1abc9c; /* Verde-azulado al pasar el mouse */
+    transform: translateX(8px);
+}
+ /* Contenido principal */
+main {
+    margin: 20px 250px; /* Deja espacio porque tienes menú a la izquierda */
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+main h2 {
+    color: #27ae60; /* Verde oscuro */
+    margin-top: 20px;
+}
+
+main p {
+    line-height: 1.6;
+}
+
+main ul {
+    margin: 15px 0;
+    padding-left: 20px;
+}
+
+main ul li {
+    margin-bottom: 8px;
+}
+
+/* Galería de imágenes moderna */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+    max-width: 800px; /* evita que se vea gigante */
+  }
+  
+  .galeria img {
+    width: 250px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s;
+    object-fit: cover; /* recorta la imagen para que no se deforme */
+  }
+  
+  .galeria img:hover {
+    transform: scale(1.05);
+  }
+
+/* Pie de página */
+footer {
+    background-color: #2ecc71; /* verde brillante */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 3px solid #27ae60;
+}
+
+footer a {
+    color: #dfffe2; /* verde muy clarito para los links */
+    text-decoration: none;
+    margin: 0 8px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #1abc9c; /* cambia a verde-azulado */
+}
